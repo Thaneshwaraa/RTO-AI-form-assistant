@@ -1,0 +1,40 @@
+# ---- Python (backend) ----
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Local environment / secrets (keep the *.example files)
+.env
+.env.local
+backend/.env
+
+# SQLite database (runtime state)
+*.db
+*.sqlite3
+backend/rto_assistant.db
+
+# Runtime file storage — user uploads & generated PDFs are not source
+backend/uploads/
+backend/generated_forms/
+
+# ---- Node / Next.js (frontend) ----
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+npm-debug.log*
+yarn-error.log*
+
+# ---- Editors / OS ----
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ---- Local agent config ----
+.claude/settings.local.json

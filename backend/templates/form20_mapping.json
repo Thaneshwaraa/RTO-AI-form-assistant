@@ -1,0 +1,15 @@
+{
+  "_comment": "Overlay mapping for the REAL official Form 20 PDF (templates/form20.pdf, 4 pages, A4 595x842). Fields place an Application value at (x, y) in PDF points (origin top-left) on the given 0-based page. Form 20 is the Application for Registration of a Motor Vehicle; only the owner/contact fields overlap with our data model.",
+  "template": "form20.pdf",
+  "title": "Form 20 - Application for Registration of a Motor Vehicle",
+  "page_size": { "width": 595, "height": 842 },
+  "marks": [],
+  "fields": {
+    "name":            { "page": 0, "x": 423, "y": 286, "size": 8 },
+    "age":             { "page": 0, "x": 470, "y": 334, "size": 9 },
+    "current_address": { "page": 0, "x": 222, "y": 367, "size": 7 },
+    "new_address":     { "page": 0, "x": 350, "y": 486, "size": 7 },
+    "mobile":          { "page": 1, "x": 355, "y": 108, "size": 9 },
+    "date":            { "page": 2, "x": 100, "y": 685, "size": 8 }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "_comment": "Overlay mapping for the REAL official Form 2 PDF (templates/form2.pdf, 6 pages, US-Letter 612x792). Each field places an Application value at (x, y) in PDF points (origin top-left) on the given 0-based page. 'multiline' fields wrap inside width/height (y is the top of the box). 'marks' are fixed marks stamped regardless of data (e.g. ticking the selected service).",
+  "template": "form2.pdf",
+  "title": "Form 2 - Driving Licence Application (Change of Address)",
+  "page_size": { "width": 612, "height": 792 },
+  "marks": [
+    { "page": 0, "x": 466, "y": 391, "text": "X", "size": 11 }
+  ],
+  "fields": {
+    "name":            { "page": 1, "x": 285, "y": 360, "size": 10 },
+    "aadhaar_number":  { "page": 1, "x": 322, "y": 294, "size": 10 },
+    "dob":             { "page": 1, "x": 432, "y": 392, "size": 9 },
+    "email":           { "page": 1, "x": 200, "y": 440, "size": 8 },
+    "mobile":          { "page": 1, "x": 428, "y": 440, "size": 9 },
+    "new_address":     { "page": 1, "x": 260, "y": 560, "size": 7, "multiline": true, "width": 110, "height": 118 },
+    "current_address": { "page": 1, "x": 377, "y": 560, "size": 7, "multiline": true, "width": 108, "height": 118 },
+    "new_pincode":     { "page": 2, "x": 265, "y": 140, "size": 9 },
+    "dl_number":       { "page": 2, "x": 300, "y": 369, "size": 10 },
+    "date":            { "page": 2, "x": 156, "y": 553, "size": 9 }
+  }
+}

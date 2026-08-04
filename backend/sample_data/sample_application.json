@@ -1,0 +1,12 @@
+{
+  "_comment": "Example fully-populated application. POST /api/applications/seed loads this so you can try the Review + PDF steps without uploading real documents.",
+  "name": "Arjun Kumar",
+  "dob": "14/08/1992",
+  "dl_number": "TN0720180001234",
+  "aadhaar_number": "1234 5678 9012",
+  "current_address": "12 Anna Nagar, Chennai, Tamil Nadu, 600040",
+  "new_address": "21 Gandhi Street, Madurai, Tamil Nadu, 625001",
+  "new_pincode": "625001",
+  "mobile": "9876543210",
+  "email": "arjun.kumar@example.com"
+}
